@@ -56,4 +56,4 @@ B.Tech – Computer Science and Engineering
 ## 🏢 Internship
 
 **CodSoft – Python Programming Internship**  
-Task 4: Rock-Paper-Scissors Game
+Task 3: Rock-Paper-Scissors Game
